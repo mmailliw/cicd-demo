@@ -23,6 +23,6 @@ jobs:
     
     - name: GitHub context
       run: |
-      echo "Repository: ${{ github.repository }}"
-      echo "Branch: ${{ github.ref }}"
-      echo "Commit SHA: ${{ github.sha }}"
+        echo "Repository: ${{ github.repository }}"
+        echo "Branch: ${{ github.ref }}"
+        echo "Commit SHA: ${{ github.sha }}"
